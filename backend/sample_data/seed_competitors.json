@@ -1,0 +1,283 @@
+{
+  "demo_user": {
+    "email": "demo@marketpulse.com",
+    "password": "demo123",
+    "full_name": "Alex Rivera",
+    "company_name": "Apex Solutions",
+    "own_positioning": "Enterprise-grade automation for mid-market ops teams at half the price of legacy vendors",
+    "target_market": "Mid-market operations teams (50-500 employees) in SaaS, fintech, and professional services who are outgrowing spreadsheets but can't afford Salesforce-tier complexity"
+  },
+  "competitors": [
+    {
+      "name": "Nexus CRM",
+      "website_url": "https://nexuscrm.io",
+      "description": "Full-featured CRM and sales automation platform targeting SMB to mid-market. Known for aggressive pricing and rapid feature development.",
+      "category": "direct",
+      "threat_score": 72,
+      "hq_location": "San Francisco, CA",
+      "employee_count_estimate": 280,
+      "monitor_targets": [
+        {"target_type": "homepage", "url": "https://nexuscrm.io", "check_frequency_hours": 24},
+        {"target_type": "pricing", "url": "https://nexuscrm.io/pricing", "check_frequency_hours": 24},
+        {"target_type": "jobs", "url": "https://nexuscrm.io/careers", "check_frequency_hours": 24},
+        {"target_type": "blog", "url": "https://nexuscrm.io/blog", "check_frequency_hours": 48}
+      ],
+      "signals": [
+        {
+          "signal_type": "pricing_change",
+          "title": "Nexus CRM dropped Starter tier by 20% — from $49 to $39/seat",
+          "description": "Nexus CRM reduced their Starter plan price from $49 to $39 per seat per month. Annual billing discount increased from 15% to 20%. Free trial extended from 14 to 30 days.",
+          "raw_evidence": "Changes detected: price drop from $49 → $39/seat, annual discount 15% → 20%, trial 14 → 30 days. Diff score: 18.4%",
+          "impact_level": "critical",
+          "strategic_implication": "Nexus is making a land-grab play targeting price-sensitive buyers — our sales team needs updated competitive pricing talking points immediately.",
+          "days_ago": 3
+        },
+        {
+          "signal_type": "hiring_signal",
+          "title": "Hiring signal (strong): Major ML/AI product investment underway",
+          "description": "Investing in: Machine Learning, AI Product, Data Infrastructure. Likely launching AI-powered forecasting or intelligent automation features in next 2 quarters.",
+          "raw_evidence": "New job titles: ['Senior ML Engineer', 'Staff ML Engineer', 'Head of AI Products', 'ML Platform Engineer', 'Data Science Lead']\nAI analysis: hiring_areas: ['Machine Learning', 'AI Products', 'Data Infrastructure'], signal_strength: 'strong'",
+          "impact_level": "high",
+          "strategic_implication": "Nexus is building AI capabilities that could close their feature gap with enterprise vendors — accelerate your own AI roadmap or risk losing 'innovation' positioning.",
+          "days_ago": 7
+        },
+        {
+          "signal_type": "review_trend",
+          "title": "Review trend: Nexus CRM reviews improving rapidly (4.1 → 4.4 on G2)",
+          "description": "Customers love: Ease of setup, Mobile app, Customer support responsiveness. Complaints: Limited reporting customization, No offline mode, API rate limits. Trend: improving. Customer profile: SMB tech companies 10-100 employees.",
+          "raw_evidence": "Trend: improving\nLoved: ['Ease of setup', 'Mobile app quality', 'Support response time']\nComplaints: ['Limited reporting', 'No offline mode', 'API rate limits']",
+          "impact_level": "high",
+          "strategic_implication": "Nexus is fixing their support issues — one of our key differentiators. Shift messaging toward reporting depth and enterprise API capabilities where they remain weak.",
+          "days_ago": 12
+        }
+      ],
+      "battlecard": {
+        "positioning_statement": "Choose Apex Solutions over Nexus CRM when your ops team needs enterprise-grade reporting, unlimited API access, and a dedicated success manager — without the enterprise price tag.",
+        "their_strengths": [
+          "Aggressive pricing and frequent discounts make initial deals easy to close",
+          "Rapidly improving mobile app with strong user reviews on ease of use",
+          "Heavy investment in ML/AI features suggests strong product roadmap",
+          "Growing brand recognition in SMB segment with strong G2 presence"
+        ],
+        "their_weaknesses": [
+          "API rate limits create real friction for ops teams running automations at scale",
+          "Reporting is shallow — no custom report builder, limited drill-down",
+          "No offline mode is a dealbreaker for field sales teams",
+          "Recent pricing volatility (20% drop) signals financial pressure or churn problems"
+        ],
+        "our_advantages": [
+          "Unlimited API calls with dedicated infrastructure — no throttling at scale",
+          "Custom report builder with 50+ pre-built templates for ops teams",
+          "Offline-first mobile design with full sync on reconnect",
+          "Transparent pricing locked in for 3 years — no surprise increases"
+        ],
+        "common_objections": [
+          {
+            "objection": "Nexus CRM is $10/seat cheaper per month",
+            "response": "That $10/seat gap disappears fast. Add their implementation cost ($5-15K for 50 seats), lack of API access forcing manual work, and the 40% productivity loss from their reporting limitations — our customers see positive ROI in 90 days."
+          },
+          {
+            "objection": "Nexus has a better mobile app according to reviews",
+            "response": "Their mobile app scores well for simplicity, but simplicity means missing features. Ask them to demo offline data capture and sync — that's where field teams tell us Nexus breaks down."
+          },
+          {
+            "objection": "They just launched AI features",
+            "response": "We've seen the job postings — they're still building it. We've had AI-powered workflow automation in production for 18 months. We can show you customer results today, not a roadmap slide."
+          },
+          {
+            "objection": "We already have a relationship with their sales team",
+            "response": "Totally fair. What I'd ask is: have you had a chance to map out what you'll need in 18 months? Many of their customers hit a ceiling around the 75-seat mark. Let's make sure you're evaluating where you're going, not just where you are."
+          }
+        ],
+        "landmines": [
+          "Can you show me how you'd build a custom report pulling data from three pipeline stages with a rolling 90-day comparison?",
+          "What happens to your automations when you hit the API rate limit mid-month?",
+          "Walk me through how your field reps capture data when they're in a dead zone with no signal."
+        ],
+        "win_themes": [
+          "Total cost of ownership over 3 years beats their discounted headline price",
+          "API-first architecture enables automation workflows Nexus simply can't support",
+          "Reporting depth that ops directors actually need vs. dashboard eye candy"
+        ],
+        "proof_points": [
+          "Customers average 2.3x more automations running vs. Nexus due to unlimited API",
+          "Implementation in 11 business days average vs. Nexus's 6-week average",
+          "98.7% customer retention over 3 years — ask Nexus for their equivalent number"
+        ],
+        "when_we_win": "We win when the buyer is a Director of Operations or RevOps lead who has lived through a bad CRM implementation and values reliability over flashy features. Deals where the evaluation includes a real API/integration test strongly favor us.",
+        "when_we_lose": "We lose when procurement is anchored on Nexus's headline price without a TCO analysis, or when the champion is a sales manager (not ops) who prioritizes the mobile app and ease of use over power features. Price-only buyers rarely stick with us."
+      }
+    },
+    {
+      "name": "FlowDesk",
+      "website_url": "https://flowdesk.app",
+      "description": "Workflow automation and lightweight CRM for creative agencies and consulting firms. Recently raised Series A and launched a mobile app.",
+      "category": "indirect",
+      "threat_score": 45,
+      "hq_location": "Austin, TX",
+      "employee_count_estimate": 85,
+      "monitor_targets": [
+        {"target_type": "homepage", "url": "https://flowdesk.app", "check_frequency_hours": 24},
+        {"target_type": "pricing", "url": "https://flowdesk.app/pricing", "check_frequency_hours": 24},
+        {"target_type": "jobs", "url": "https://flowdesk.app/jobs", "check_frequency_hours": 48},
+        {"target_type": "blog", "url": "https://flowdesk.app/blog", "check_frequency_hours": 48}
+      ],
+      "signals": [
+        {
+          "signal_type": "product_launch",
+          "title": "Product launch: FlowDesk mobile app now available on iOS and Android",
+          "description": "FlowDesk launched a native mobile app for iOS and Android, enabling field access to workflows and client communications. App has 4.2 stars with 200+ reviews in first week.",
+          "raw_evidence": "Blog post detected: 'Introducing FlowDesk Mobile — Take Your Workflows Everywhere'. App Store and Play Store links live. 4.2 star average from 247 reviews.",
+          "impact_level": "high",
+          "strategic_implication": "FlowDesk is closing the mobile gap. Their agency customers can now compete with us on mobility. Reinforce our offline-first advantage and superior data sync.",
+          "days_ago": 5
+        },
+        {
+          "signal_type": "funding",
+          "title": "FlowDesk raises $8M Series A to accelerate enterprise expansion",
+          "description": "FlowDesk announced $8M Series A funding led by Sequoia Seed. CEO stated plans to triple engineering team and expand into enterprise accounts over 18 months.",
+          "raw_evidence": "Press release: 'FlowDesk Secures $8M Series A'. Investors: Sequoia Seed, First Round Capital. Quote from CEO: 'We're moving upmarket to serve the mid-market ops teams that need more than spreadsheets but less than Salesforce.'",
+          "impact_level": "high",
+          "strategic_implication": "FlowDesk is now directly targeting our core market with fresh capital. Expect aggressive hiring, pricing changes, and enterprise features within 6 months. Flag all FlowDesk deals as high-priority.",
+          "days_ago": 14
+        }
+      ],
+      "battlecard": {
+        "positioning_statement": "Choose Apex Solutions over FlowDesk when you need a battle-tested platform with enterprise integrations, not a well-funded startup still finding product-market fit in the mid-market.",
+        "their_strengths": [
+          "Strong product design and UX — consistently praised in agency/consulting verticals",
+          "Fresh Series A capital enables rapid feature development and sales investment",
+          "New mobile app closes a major gap and expands their addressable market",
+          "Loyal early customer base in creative agencies provides strong word-of-mouth"
+        ],
+        "their_weaknesses": [
+          "Unproven in mid-market ops teams — their DNA is agencies, not ops-heavy companies",
+          "Integrations are shallow: 12 native integrations vs. our 85+",
+          "No dedicated customer success team — purely self-serve with community support",
+          "Enterprise features (SSO, audit logs, permissions) not yet available"
+        ],
+        "our_advantages": [
+          "85+ native integrations with enterprise tools (Salesforce, SAP, NetSuite, Workday)",
+          "Dedicated CSM from day one — not a ticket queue",
+          "SOC 2 Type II certified — enterprise security that FlowDesk doesn't yet have",
+          "5 years of mid-market ops expertise baked into workflows and templates"
+        ],
+        "common_objections": [
+          {
+            "objection": "FlowDesk looks more modern and is easier to use",
+            "response": "They've built a beautiful tool for agencies. But 'easy' for a 10-person creative team is different from 'powerful enough' for a 150-person ops team. Let's look at your specific workflow requirements — we can show you how we handle the scenarios FlowDesk can't."
+          },
+          {
+            "objection": "They just raised $8M — they're going to catch up fast",
+            "response": "Series A money is exciting, but it takes 12-18 months to ship and mature enterprise features. You need something that works today. And when they do ship enterprise features, we'll be 5 years ahead on stability and integrations."
+          },
+          {
+            "objection": "Their pricing is lower",
+            "response": "Their pricing is built for agencies with 5-10 users. When you scale to 50+ seats and need enterprise integrations, the gap closes fast — especially once you factor in their lack of CSM support."
+          },
+          {
+            "objection": "Their mobile app looks really good",
+            "response": "It launched 2 weeks ago. Ask them about offline sync, data conflict resolution, and enterprise MDM compatibility. These are things we've been solving for 3 years."
+          }
+        ],
+        "landmines": [
+          "Can you show me how you handle role-based permissions for 5 different departments with different data access needs?",
+          "What's your process when we need to integrate with our ERP system that uses a custom API?",
+          "If we need help configuring a complex workflow at 11pm before a client deadline, what do we do?"
+        ],
+        "win_themes": [
+          "Integration depth that actually connects to the tools ops teams already use",
+          "Enterprise security and compliance that finance and legal can approve",
+          "Human support that scales with you — not a forum and a chatbot"
+        ],
+        "proof_points": [
+          "85+ native integrations vs FlowDesk's 12 — including all major ERPs",
+          "SOC 2 Type II certified since 2022 — FlowDesk has no compliance certification",
+          "Average CSM response time: 47 minutes during business hours"
+        ],
+        "when_we_win": "We win when the buyer has experienced the pain of outgrowing a lightweight tool and is evaluating based on long-term fit. Security, compliance, and integration requirements are our strongest ground.",
+        "when_we_lose": "We lose when the buyer is design-driven, values aesthetics over functionality, and is a smaller team (under 30 seats) where FlowDesk's simplicity genuinely serves them better. Don't chase every deal."
+      }
+    },
+    {
+      "name": "SimpleOps",
+      "website_url": "https://simpleops.co",
+      "description": "Early-stage operations management tool focused on small teams. Limited features, low pricing, mostly bootstrapped.",
+      "category": "emerging",
+      "threat_score": 28,
+      "hq_location": "Remote",
+      "employee_count_estimate": 12,
+      "monitor_targets": [
+        {"target_type": "homepage", "url": "https://simpleops.co", "check_frequency_hours": 48},
+        {"target_type": "pricing", "url": "https://simpleops.co/pricing", "check_frequency_hours": 48},
+        {"target_type": "jobs", "url": "https://simpleops.co/jobs", "check_frequency_hours": 72}
+      ],
+      "signals": [
+        {
+          "signal_type": "hiring_signal",
+          "title": "Hiring signal (weak): SimpleOps adding junior engineering capacity",
+          "description": "Investing in: Frontend Development, Customer Support. Likely growing user base requiring support capacity. Early-stage growth, not a strategic initiative signal.",
+          "raw_evidence": "New job titles: ['Junior Frontend Developer', 'Customer Support Specialist', 'Part-time Marketing Coordinator']\nAI analysis: hiring_areas: ['Frontend', 'Support'], signal_strength: 'weak'",
+          "impact_level": "low",
+          "strategic_implication": "SimpleOps is growing but slowly and without strategic direction. Monitor quarterly but no immediate action required.",
+          "days_ago": 18
+        }
+      ],
+      "battlecard": {
+        "positioning_statement": "SimpleOps is a starting point for tiny teams — Apex Solutions is built for teams that have graduated from it.",
+        "their_strengths": [
+          "Extremely low price point ($9/seat) attracts budget-constrained small teams",
+          "Simple onboarding with no implementation required",
+          "Low commitment — month-to-month only, easy to cancel"
+        ],
+        "their_weaknesses": [
+          "Feature set limited to basic task management and status tracking",
+          "No integrations with any external tools",
+          "No reporting beyond basic dashboards",
+          "No mobile app, no API, no customization"
+        ],
+        "our_advantages": [
+          "Full workflow automation vs. their manual task tracking",
+          "85+ integrations vs. their zero",
+          "Custom reporting and analytics vs. their static dashboards",
+          "Dedicated support vs. their email-only async response"
+        ],
+        "common_objections": [
+          {
+            "objection": "SimpleOps is much cheaper",
+            "response": "SimpleOps is a task list with a nice UI. If that's all you need, it's fine. But when you need to automate even one workflow, connect to one existing tool, or pull one custom report, you'll hit a wall. Our free trial shows you exactly where that wall is."
+          },
+          {
+            "objection": "We're a small team, we don't need all your features",
+            "response": "That's fair — and we have a plan sized for growing teams. The question is where you'll be in 18 months. SimpleOps customers almost always come to us after their first growth hire creates coordination problems."
+          },
+          {
+            "objection": "It's easier to just start with SimpleOps",
+            "response": "Migration is the real cost. We can match their onboarding time with our guided setup, and you avoid migrating 18 months of data later. Let me show you our 'Start Simple' configuration."
+          },
+          {
+            "objection": "We like their no-commitment month-to-month",
+            "response": "We offer month-to-month on our Starter plan too. And we're confident enough in the product that we offer a 60-day money-back guarantee — SimpleOps doesn't."
+          }
+        ],
+        "landmines": [
+          "How do you currently handle handoffs between your ops team and your client-facing team?",
+          "What does your reporting process look like at end of quarter when leadership wants a performance summary?",
+          "What happens when you need to connect your ops data to your billing system?"
+        ],
+        "win_themes": [
+          "Growth-readiness: built for where you're going, not where you are",
+          "Automation that eliminates manual work SimpleOps requires",
+          "Integration with tools they already pay for"
+        ],
+        "proof_points": [
+          "73% of our customers switched from tools like SimpleOps within their first growth year",
+          "Average team saves 6.5 hours/week on manual coordination after switching to us",
+          "SimpleOps has 0 integrations — we have 85+"
+        ],
+        "when_we_win": "We win easily when the prospect has already felt the pain of SimpleOps limitations — usually triggered by a new hire, a new client, or their first attempt to pull a board-level report.",
+        "when_we_lose": "We rarely lose to SimpleOps in a fair evaluation. When we do, it's pure budget constraint in teams under 5 people. These aren't our customers yet — but they will be."
+      }
+    }
+  ]
+}
